@@ -41,7 +41,7 @@ var app = builder.Build();
 app.MapOpenApi();
 app.MapScalarApiReference(options =>
 {
-    options.Title = "API de Cadastramento de Pessoas";
+    options.Title = "API de Contatos";
     options.Theme = ScalarTheme.BluePlanet;
     options.DarkMode = true;
 });

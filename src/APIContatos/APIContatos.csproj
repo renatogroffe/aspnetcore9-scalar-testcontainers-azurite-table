@@ -9,7 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Azure.Data.Tables" Version="12.11.0" />
     <PackageReference Include="Bogus" Version="35.6.3" />
-    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.8" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.9" />
     <PackageReference Include="Scalar.AspNetCore" Version="2.8.0" />
     <PackageReference Include="Testcontainers.Azurite" Version="4.7.0" />
   </ItemGroup>
